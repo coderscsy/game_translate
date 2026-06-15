@@ -1,0 +1,31 @@
+# Upstream / large trees not part of this repo
+AiNiee/
+AiNiee-main/
+AiNiee7.2.2/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+.venv312/
+.venv/
+venv/
+env/
+
+# Build / packaging artifacts
+build/
+dist/
+
+# Downloaded third-party tools (re-downloadable)
+AiNiee_TSV/_xuat_dl/
+
+# Scratch / temp / logs
+AiNiee_TSV/_e2e_tmp/
+AiNiee_TSV/_verify_tmp/
+AiNiee_TSV/_verify_tmp_repo/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
