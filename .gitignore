@@ -1,0 +1,38 @@
+# Prebuilt dist / other trees (not source)
+AiNiee/
+AiNiee7.2.2/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# Virtual environments
+.venv312/
+.venv/
+venv/
+env/
+
+# Build / packaging artifacts (the exe is published via GitHub Releases)
+build/
+dist/
+
+# Downloaded third-party tools (re-downloadable)
+AiNiee_TSV/_xuat_dl/
+
+# Internal task spec + dev/verification scripts (not part of the published project)
+AiNiee_TSV/SKILL_*.md
+AiNiee_TSV/_*.py
+AiNiee_TSV/TsvReader.py
+AiNiee_TSV/TsvWriter.py
+
+# Scratch / temp / logs
+AiNiee_TSV/_e2e_tmp/
+AiNiee_TSV/_verify_tmp/
+AiNiee_TSV/_verify_tmp_repo/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
