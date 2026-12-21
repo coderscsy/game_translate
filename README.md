@@ -6,7 +6,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 ![Engine](https://img.shields.io/badge/AiNiee-TSV%20support-brightgreen)
 ![Unity](https://img.shields.io/badge/Unity-XUAT%20%2B%20ReiPatcher-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License: MITNC-1.0 for coderscsy contributions](https://img.shields.io/badge/License-MITNC--1.0-red)](LICENSE.coderscsy)
 
 ---
 
@@ -124,4 +124,14 @@ Python 3.12 · [AiNiee](https://github.com/NEKOparapa/AiNiee)（TSV 扩展）· 
 
 ## License
 
-本仓库新增的工具与补丁以 **MIT** 提供；上游 AiNiee、XUnity.AutoTranslator、BepInEx 等各自遵循其原始许可证。
+本仓库中 coderscsy 拥有版权的新增工具与补丁采用 **MITNC-1.0**；上游 AiNiee、XUnity.AutoTranslator、BepInEx 等各自遵循其原始许可证。
+
+## License scope / 许可证适用范围
+
+As distributed in this revision and later revisions, original copyrightable contributions owned by coderscsy are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE.coderscsy). This statement applies only to rights held by coderscsy; it does not claim ownership of other contributors' work.
+
+Upstream code, third-party components, assets, and contributions owned by others retain their original licenses and notices. Any existing `LICENSE` file and third-party notices are preserved for that material. This change does not revoke permissions already granted for earlier releases.
+
+本版本及后续版本中，coderscsy 拥有版权的原创贡献采用 [MITNC-1.0](LICENSE.coderscsy)，包含 Anthropic 排除条款。上游代码、第三方组件、素材及其他贡献者的作品继续遵循其原始许可证；既有许可声明予以保留，先前版本已授予的权利不受影响。
+
+MITNC-1.0 is a custom source-available license, not the standard MIT license or an OSI-approved open-source license. Its SPDX identifier is `LicenseRef-MITNC-1.0`.
